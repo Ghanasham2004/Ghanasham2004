@@ -105,15 +105,15 @@ Multilingual conversational AI healthcare platform with real-time EHR sync over 
 
 ## Leadership & Community
 
+- **Founder & Developer** — Official CodeCrafters
 - **GDG Campus Co-Organizer**
 - **Technical Head** — CSESA NKOCET
-- **Builder** — Official CodeCrafters
 - **Unstop Campus Ambassador**
 
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ghanashamirshetti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>&nbsp;<a href="mailto:irashettig@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>&nbsp;<a href="https://www.officialcodecrafters.in"><img src="https://img.shields.io/badge/Website-CodeCrafters-111827?style=for-the-badge&logo=vercel&logoColor=white" height="28"/></a>
+  <a href="https://www.linkedin.com/in/ghanashamirshetti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>&nbsp;<a href="mailto:irashettig@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>&nbsp;<a href="https://www.officialcodecrafters.in"><img src="https://img.shields.io/badge/Website-Official%20CodeCrafters-111827?style=for-the-badge&logo=vercel&logoColor=white" height="28"/></a>
 </p>
 
 <div align="center">
